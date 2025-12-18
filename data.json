@@ -1,0 +1,12 @@
+[
+{ "_id": "1", "title": "Book 1", "author": "Author A", "year": 2001, "status": "Available" },
+{ "_id": "2", "title": "Book 2", "author": "Author B", "year": 2002, "status": "Borrowed" },
+{ "_id": "3", "title": "Book 3", "author": "Author C", "year": 2003, "status": "Available" },
+{ "_id": "4", "title": "Book 4", "author": "Author D", "year": 2004, "status": "Available" },
+{ "_id": "5", "title": "Book 5", "author": "Author E", "year": 2005, "status": "Borrowed" },
+{ "_id": "6", "title": "Book 6", "author": "Author F", "year": 2006, "status": "Available" },
+{ "_id": "7", "title": "Book 7", "author": "Author G", "year": 2007, "status": "Available" },
+{ "_id": "8", "title": "Book 8", "author": "Author H", "year": 2008, "status": "Borrowed" },
+{ "_id": "9", "title": "Book 9", "author": "Author I", "year": 2009, "status": "Available" },
+{ "_id": "10", "title": "Book 10", "author": "Author J", "status": "Available" }
+]
